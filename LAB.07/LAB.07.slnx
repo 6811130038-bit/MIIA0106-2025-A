@@ -1,0 +1,12 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="LAB.07-2/LAB.07-2.vcxproj" />
+  <Project Path="LAB.07-3/LAB.07-3.vcxproj" />
+  <Project Path="LAB.07-4/LAB.07-4.vcxproj" />
+  <Project Path="LAB.07-5/LAB.07-5.vcxproj" />
+  <Project Path="LAB.07-6/LAB.07-6.vcxproj" />
+  <Project Path="LAB.07/LAB.07.vcxproj" />
+</Solution>

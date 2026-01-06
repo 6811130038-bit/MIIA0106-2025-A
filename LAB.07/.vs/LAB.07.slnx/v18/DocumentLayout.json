@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\08671\\source\\repos\\LAB.07\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6F713626-544E-4196-A03D-56CA305DDE35}|LAB.07-6\\LAB.07-6.vcxproj|C:\\Users\\08671\\source\\repos\\LAB.07\\LAB.07-6\\LAB.07-6.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6F713626-544E-4196-A03D-56CA305DDE35}|LAB.07-6\\LAB.07-6.vcxproj|solutionrelative:LAB.07-6\\LAB.07-6.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7B217FAF-502E-4E42-AB86-54CC1D0BB806}|LAB.07-5\\LAB.07-5.vcxproj|C:\\Users\\08671\\source\\repos\\LAB.07\\LAB.07-5\\LAB.07-5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7B217FAF-502E-4E42-AB86-54CC1D0BB806}|LAB.07-5\\LAB.07-5.vcxproj|solutionrelative:LAB.07-5\\LAB.07-5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEE8A8FF-CF38-4712-9F26-815C37F6BE96}|LAB.07-4\\LAB.07-4.vcxproj|C:\\Users\\08671\\source\\repos\\LAB.07\\LAB.07-4\\LAB.07-4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DEE8A8FF-CF38-4712-9F26-815C37F6BE96}|LAB.07-4\\LAB.07-4.vcxproj|solutionrelative:LAB.07-4\\LAB.07-4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{27F40CD7-A709-4FD2-9105-977B124B4C21}|LAB.07-3\\LAB.07-3.vcxproj|C:\\Users\\08671\\source\\repos\\LAB.07\\LAB.07-3\\LAB.07-3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{27F40CD7-A709-4FD2-9105-977B124B4C21}|LAB.07-3\\LAB.07-3.vcxproj|solutionrelative:LAB.07-3\\LAB.07-3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC89C451-F518-4A29-9629-BE255991B1D0}|LAB.07-2\\LAB.07-2.vcxproj|C:\\Users\\08671\\source\\repos\\LAB.07\\LAB.07-2\\LAB.07-2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BC89C451-F518-4A29-9629-BE255991B1D0}|LAB.07-2\\LAB.07-2.vcxproj|solutionrelative:LAB.07-2\\LAB.07-2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC9491F9-94FD-4561-96D6-FA42DDA4EC0F}|LAB.07\\LAB.07.vcxproj|C:\\Users\\08671\\source\\repos\\LAB.07\\LAB.07\\LAB.07.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{EC9491F9-94FD-4561-96D6-FA42DDA4EC0F}|LAB.07\\LAB.07.vcxproj|solutionrelative:LAB.07\\LAB.07.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LAB.07-6.cpp",
+              "DocumentMoniker": "C:\\Users\\08671\\source\\repos\\LAB.07\\LAB.07-6\\LAB.07-6.cpp",
+              "RelativeDocumentMoniker": "LAB.07-6\\LAB.07-6.cpp",
+              "ToolTip": "C:\\Users\\08671\\source\\repos\\LAB.07\\LAB.07-6\\LAB.07-6.cpp",
+              "RelativeToolTip": "LAB.07-6\\LAB.07-6.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAADwvyMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-06T14:59:02.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LAB.07-5.cpp",
+              "DocumentMoniker": "C:\\Users\\08671\\source\\repos\\LAB.07\\LAB.07-5\\LAB.07-5.cpp",
+              "RelativeDocumentMoniker": "LAB.07-5\\LAB.07-5.cpp",
+              "ToolTip": "C:\\Users\\08671\\source\\repos\\LAB.07\\LAB.07-5\\LAB.07-5.cpp",
+              "RelativeToolTip": "LAB.07-5\\LAB.07-5.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-06T14:58:01.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LAB.07-4.cpp",
+              "DocumentMoniker": "C:\\Users\\08671\\source\\repos\\LAB.07\\LAB.07-4\\LAB.07-4.cpp",
+              "RelativeDocumentMoniker": "LAB.07-4\\LAB.07-4.cpp",
+              "ToolTip": "C:\\Users\\08671\\source\\repos\\LAB.07\\LAB.07-4\\LAB.07-4.cpp",
+              "RelativeToolTip": "LAB.07-4\\LAB.07-4.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-06T14:57:17.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LAB.07-3.cpp",
+              "DocumentMoniker": "C:\\Users\\08671\\source\\repos\\LAB.07\\LAB.07-3\\LAB.07-3.cpp",
+              "RelativeDocumentMoniker": "LAB.07-3\\LAB.07-3.cpp",
+              "ToolTip": "C:\\Users\\08671\\source\\repos\\LAB.07\\LAB.07-3\\LAB.07-3.cpp",
+              "RelativeToolTip": "LAB.07-3\\LAB.07-3.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-06T14:56:25.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LAB.07-2.cpp",
+              "DocumentMoniker": "C:\\Users\\08671\\source\\repos\\LAB.07\\LAB.07-2\\LAB.07-2.cpp",
+              "RelativeDocumentMoniker": "LAB.07-2\\LAB.07-2.cpp",
+              "ToolTip": "C:\\Users\\08671\\source\\repos\\LAB.07\\LAB.07-2\\LAB.07-2.cpp",
+              "RelativeToolTip": "LAB.07-2\\LAB.07-2.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-06T14:54:32.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LAB.07.cpp",
+              "DocumentMoniker": "C:\\Users\\08671\\source\\repos\\LAB.07\\LAB.07\\LAB.07.cpp",
+              "RelativeDocumentMoniker": "LAB.07\\LAB.07.cpp",
+              "ToolTip": "C:\\Users\\08671\\source\\repos\\LAB.07\\LAB.07\\LAB.07.cpp",
+              "RelativeToolTip": "LAB.07\\LAB.07.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-06T14:51:37.326Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
